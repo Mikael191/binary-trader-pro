@@ -1,0 +1,45 @@
+.navbar {
+  background: #131722;
+  border-bottom: 1px solid #2a2e39;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2962ff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.balance-display {
+  background: #1e222d;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #26a69a;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.balance-amount {
+  font-family: 'Courier New', monospace;
+}

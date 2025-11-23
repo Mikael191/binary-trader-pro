@@ -1,0 +1,85 @@
+.chart-panel {
+  background: #131722;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.chart-header {
+  padding: 20px;
+  border-bottom: 1px solid #2a2e39;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.chart-info h2 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  color: #d1d4dc;
+}
+
+.price-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.current-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #d1d4dc;
+  font-family: 'Courier New', monospace;
+}
+
+.chart-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.timeframe-selector {
+  display: flex;
+  gap: 8px;
+}
+
+.timeframe-btn {
+  padding: 10px 20px;
+  background: #1e222d;
+  border: 1px solid #2a2e39;
+  border-radius: 6px;
+  color: #787b86;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.timeframe-btn:hover {
+  background: #2a2e39;
+  color: #d1d4dc;
+}
+
+.timeframe-btn.active {
+  background: #2962ff;
+  border-color: #2962ff;
+  color: white;
+}
+
+.candle-timer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1e222d;
+  padding: 10px 16px;
+  border-radius: 6px;
+  color: #ff9800;
+  font-weight: 600;
+}
+
+.chart-container {
+  flex: 1;
+  position: relative;
+}

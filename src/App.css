@@ -1,0 +1,46 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0a0e27;
+  color: #d1d4dc;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 280px 1fr 400px;
+  flex: 1;
+  overflow: hidden;
+  gap: 1px;
+  background: #1e222d;
+}
+
+.center-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.right-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: #1e222d;
+  overflow-y: auto;
+}
+
+@media (max-width: 1400px) {
+  .main-container {
+    grid-template-columns: 250px 1fr 350px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .main-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .right-content {
+    display: none;
+  }
+}
